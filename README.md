@@ -507,25 +507,6 @@ The TRANSITIQ dashboard is designed around the following sections:
 6.  **Transport Mode Lab** -- Interactive scenario-based comparison of
     transport options.
 
-### Dashboard Screenshots
-
-Add screenshots to `docs/screenshots/` and update the image paths below
-to match the actual filenames.
-
-``` markdown
-![TRANSITIQ Dashboard Overview](docs/screenshots/dashboard-overview.png)
-![TRANSITIQ Route Analytics](docs/screenshots/route-analytics.png)
-![TRANSITIQ Demand Forecasting](docs/screenshots/demand-forecasting.png)
-```
-
-Suggested screenshots:
-
--   Dashboard Overview
--   India Geographical Map
--   Route Analytics
--   Time Analytics
--   Demand Forecasting
--   Transport Mode Lab
 
 ## Machine Learning and Evaluation
 
